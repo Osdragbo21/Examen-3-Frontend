@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  /* Colores de tu configuración de LunaVet */
+  --color-primary: #3B82F6;
+  --color-primary-hover: #2563EB;
+  
+  --color-dark-main: #0F172A;
+  --color-dark-secondary: #1E293B;
+  
+  --color-light-main: #F8FAFC;
+}
+
+/* Forzamos que el cuerpo sea oscuro para que las letras claras resalten */
+@layer base {
+  body {
+    @apply bg-dark-main text-light-main;
+  }
+}
